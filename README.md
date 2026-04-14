@@ -75,6 +75,4 @@ src/
 - **Vanilla CSS:** Proves that complex, beautiful, responsive, and animated user interfaces can be built effectively without heavy CSS frameworks like Tailwind or Bootstrap.
 - **No Reliance on Exernal State Libraries:** Effectively manages complex global-like state (watchlists, auth, active menus) entirely through standard React hooks (`useState`, `useCallback`, `useMemo`) using strategic Prop Drilling.
 
-## 📜 License
 
-This project is licensed under the MIT License.
