@@ -1,0 +1,46 @@
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  height: var(--nav-h);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 40px;
+  background: linear-gradient(to bottom, rgba(6,6,15,0.98), transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  transition: background 0.3s;
+}
+.navbar.scrolled { background: rgba(6,6,15,0.98); }
+.nav-logo { font-family: 'Cinzel', serif; font-size: 22px; font-weight: 700; letter-spacing: 2px;
+  background: linear-gradient(135deg, #e63946, #f7b731);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  cursor: pointer; user-select: none;
+}
+.nav-links { display: flex; gap: 4px; align-items: center; }
+.nav-link {
+  padding: 8px 16px; border-radius: 6px; font-size: 14px; font-weight: 500;
+  color: var(--text2); cursor: pointer; transition: color 0.2s, background 0.2s;
+  position: relative; border: none; background: none; font-family: 'DM Sans', sans-serif;
+}
+.nav-link:hover { color: var(--text); background: rgba(255,255,255,0.06); }
+.nav-link.active { color: var(--text); }
+.nav-link.active::after {
+  content: ''; position: absolute; bottom: 2px; left: 50%; transform: translateX(-50%);
+  width: 18px; height: 2px; background: var(--accent); border-radius: 1px;
+}
+.nav-actions { display: flex; gap: 8px; align-items: center; }
+.nav-icon-btn {
+  width: 38px; height: 38px; border-radius: 8px; background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border); color: var(--text2); cursor: pointer;
+  display: flex; align-items: center; justify-content: center; font-size: 16px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.nav-icon-btn:hover { background: rgba(255,255,255,0.12); color: var(--text); border-color: var(--text3); }
+.nav-icon-btn.active { background: rgba(230,57,70,0.15); color: var(--accent); border-color: rgba(230,57,70,0.3); }
+.avatar-btn {
+  width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, #e63946, #f7b731);
+  border: none; cursor: pointer; font-size: 14px; font-weight: 700;
+  color: white; display: flex; align-items: center; justify-content: center;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.avatar-btn:hover { transform: scale(1.08); box-shadow: 0 4px 16px rgba(230,57,70,0.4); }
+
+.main-content { padding-top: var(--nav-h); min-height: 100vh; }

@@ -1,0 +1,20 @@
+.skeleton { animation: shimmer 1.5s infinite; }
+@keyframes shimmer {
+  0%   { background-position: -300px 0; }
+  100% { background-position: 300px 0; }
+}
+.skeleton-card {
+  border-radius: var(--radius); overflow: hidden; background: var(--card); border: 1px solid var(--border);
+}
+.skeleton-poster {
+  width: 100%; aspect-ratio: 2/3;
+  background: linear-gradient(90deg, var(--bg2) 0%, var(--bg3) 50%, var(--bg2) 100%);
+  background-size: 600px 100%;
+  animation: shimmer 1.5s infinite;
+}
+.skeleton-info { padding: 10px 12px; }
+.skeleton-line {
+  height: 12px; border-radius: 6px; margin-bottom: 6px;
+  background: linear-gradient(90deg, var(--bg2) 0%, var(--bg3) 50%, var(--bg2) 100%);
+  background-size: 600px 100%; animation: shimmer 1.5s infinite;
+}

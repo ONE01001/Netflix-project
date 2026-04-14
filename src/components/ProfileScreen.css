@@ -1,0 +1,34 @@
+.profile-screen { padding: 40px; max-width: 900px; margin: 0 auto; animation: screenIn 0.4s var(--transition) both; }
+.profile-header {
+  display: flex; align-items: center; gap: 24px; margin-bottom: 40px;
+  padding-bottom: 32px; border-bottom: 1px solid var(--border);
+}
+.profile-avatar {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: linear-gradient(135deg, #e63946, #f7b731);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 32px; font-weight: 700; color: white;
+  flex-shrink: 0;
+}
+.profile-name { font-family: 'Cinzel', serif; font-size: 26px; font-weight: 700; }
+.profile-since { color: var(--text3); font-size: 13px; margin-top: 4px; }
+.profile-tabs { display: flex; gap: 4px; margin-bottom: 28px; border-bottom: 1px solid var(--border); }
+.profile-tab {
+  padding: 10px 20px; font-size: 14px; font-weight: 500; cursor: pointer;
+  color: var(--text2); border: none; background: none; font-family: 'DM Sans', sans-serif;
+  border-bottom: 2px solid transparent; transition: color 0.2s, border-color 0.2s;
+  margin-bottom: -1px;
+}
+.profile-tab.active { color: var(--text); border-bottom-color: var(--accent); }
+.profile-tab:hover { color: var(--text); }
+.profile-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 14px; }
+.profile-empty { text-align: center; padding: 60px 20px; color: var(--text3); }
+.profile-empty-icon { font-size: 40px; margin-bottom: 12px; }
+.profile-empty-text { font-size: 14px; }
+.signout-btn {
+  margin-top: 32px; padding: 12px 28px; background: rgba(230,57,70,0.1);
+  border: 1px solid rgba(230,57,70,0.3); border-radius: 8px; color: var(--accent);
+  cursor: pointer; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 600;
+  transition: all 0.2s; display: inline-flex; align-items: center; gap: 8px;
+}
+.signout-btn:hover { background: rgba(230,57,70,0.2); transform: translateY(-1px); }

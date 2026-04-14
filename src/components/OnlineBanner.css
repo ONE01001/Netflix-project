@@ -1,0 +1,17 @@
+.online-banner {
+  position: fixed; bottom: 24px; right: 24px; z-index: 500;
+  padding: 12px 20px; border-radius: 12px; font-size: 13px; font-weight: 600;
+  display: flex; align-items: center; gap: 10px;
+  animation: bannerSlide 0.4s var(--transition) forwards;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+@keyframes bannerSlide { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+.online-banner.offline { background: #1a0a0a; border: 1px solid rgba(230,57,70,0.4); color: var(--accent); }
+.online-banner.online  { background: #0a1a0a; border: 1px solid rgba(52,211,153,0.4); color: #34d399; }
+.status-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
+.status-dot.red { background: var(--accent); }
+.status-dot.green { background: #34d399; }
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:0.7;transform:scale(1.3);} }

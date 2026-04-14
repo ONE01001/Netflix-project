@@ -1,0 +1,65 @@
+.movie-card {
+  border-radius: var(--radius); overflow: hidden; cursor: pointer;
+  background: var(--card); border: 1px solid var(--border);
+  transition: transform 0.25s var(--transition), box-shadow 0.25s var(--transition), border-color 0.25s;
+  animation: cardFadeIn 0.4s var(--transition) both;
+  position: relative;
+}
+@keyframes cardFadeIn { from { opacity:0; transform:scale(0.95) translateY(12px); } to { opacity:1; transform:scale(1) translateY(0); } }
+.movie-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 48px rgba(0,0,0,0.5), var(--glow2);
+  border-color: rgba(76,201,240,0.25);
+  z-index: 2;
+}
+.card-poster {
+  width: 100%; aspect-ratio: 2/3; position: relative; overflow: hidden;
+  background: var(--bg3);
+}
+.card-poster img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.35s var(--transition);
+}
+.movie-card:hover .card-poster img { transform: scale(1.06); }
+.card-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(6,6,15,0.95) 0%, transparent 50%);
+  opacity: 0; transition: opacity 0.25s;
+  display: flex; align-items: flex-end; padding: 12px;
+  flex-direction: column; justify-content: flex-end;
+}
+.movie-card:hover .card-overlay { opacity: 1; }
+.card-overlay-actions { display: flex; gap: 6px; width: 100%; }
+.card-action-btn {
+  flex: 1; padding: 7px 0; border-radius: 6px; border: none; cursor: pointer;
+  font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 600;
+  transition: transform 0.15s, opacity 0.15s;
+}
+.card-action-btn:hover { transform: scale(1.03); }
+.card-action-btn.watch { background: var(--accent); color: white; }
+.card-action-btn.save { background: rgba(255,255,255,0.15); color: var(--text); border: 1px solid rgba(255,255,255,0.2); }
+.card-placeholder {
+  width: 100%; aspect-ratio: 2/3;
+  background: linear-gradient(135deg, var(--bg2) 0%, var(--bg3) 100%);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: var(--text3); text-align: center; padding: 12px; gap: 8px;
+}
+.card-placeholder-icon { font-size: 32px; opacity: 0.5; }
+.card-placeholder-text { font-size: 11px; line-height: 1.4; opacity: 0.7; }
+.card-info { padding: 10px 12px; }
+.card-title { font-size: 13px; font-weight: 600; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-meta { display: flex; justify-content: space-between; align-items: center; }
+.card-year { font-size: 11px; color: var(--text3); }
+.card-rating { font-size: 11px; color: var(--accent2); font-weight: 700; }
+.card-type-badge {
+  position: absolute; top: 8px; left: 8px;
+  background: rgba(6,6,15,0.85); border-radius: 4px;
+  padding: 2px 7px; font-size: 10px; font-weight: 600; color: var(--text2);
+  border: 1px solid var(--border);
+  text-transform: uppercase; letter-spacing: 0.5px;
+}
+.card-saved-badge {
+  position: absolute; top: 8px; right: 8px; font-size: 14px;
+  background: rgba(6,6,15,0.85); border-radius: 50%;
+  width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;
+}
